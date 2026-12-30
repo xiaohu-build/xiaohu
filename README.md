@@ -34,7 +34,6 @@ and ideas it builds on is named in CREDITS.md. Your
 |----------|----------|-----|
 | **Windows x64** | [Xiaohu-x64.7z](../../releases) | Run installer → launch Xiaohu |
 | **Linux x64** | [Xiaohu-Linux-x64.run](../../releases) | `chmod +x` → run installer |
-| **macOS Apple Silicon** | [Xiaohu-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
 ---
 
